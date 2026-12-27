@@ -1,0 +1,54 @@
+# Private/local source files and generated shot-level or model artifacts
+/data/
+/models/
+/results/*
+!/results/summary/
+/results/summary/*
+!/results/summary/research_summary.md
+
+# Publish only the three reviewed aggregate summary figures
+/figures/*
+!/figures/summary/
+/figures/summary/*
+!/figures/summary/01_observed_efficiency.png
+!/figures/summary/02_coverage_and_bounds.png
+!/figures/summary/03_baylor_scenario.png
+
+# Avoid inadvertently publishing a data export or serialized model elsewhere
+*.parquet
+*.feather
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.rds
+*.Rds
+*.RData
+*.rdata
+*.pkl
+*.pickle
+*.joblib
+*.db
+*.sqlite
+*.sqlite3
+
+# Local development and credentials
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.idea/
+.vscode/
+.Rproj.user/
+.Rhistory
+.Ruserdata
+.DS_Store
+.env
+.env.*
+!.env.example
+*.pem
+*.key
